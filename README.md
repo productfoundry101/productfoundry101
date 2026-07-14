@@ -30,7 +30,7 @@ Product manager, indie product builder, and problem-solver. This is a place wher
 
 ## Tech I work with
 
-`TypeScript` · `React` · `Supabase` · `LLMs / AI APIs` · `Node.js`
+`Python` · `CLI` · `TypeScript` · `React` · `Supabase` · `LLMs / AI APIs` · `Node.js` · `SQL`
 
 ---
 
