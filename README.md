@@ -8,6 +8,7 @@ Product manager, indie product builder, and problem-solver. This is a place wher
 
 | Project | What it does | Stack |
 |---------|-------------|-------|
+| [Account Manager Copilot](https://github.com/productfoundry101/AccountManager-Copilot) | Grounded AI copilot for sales account managers — flags at-risk renewals and answers account questions with a source on every fact | Python · Streamlit · LLM · Evals |
 | [AI Evals Bootcamp](https://github.com/productfoundry101/ai-evals-bootcamp) | 21-day interactive course teaching PMs how to evaluate AI systems — using real data, in Claude Code | Claude Code · AI Evals |
 | [Doc Whisperer](https://github.com/productfoundry101/Doc-Whisperer) | Upload or paste any document and get structured AI-powered feedback | React · TypeScript · AI |
 | [Trip Planner](https://github.com/productfoundry101/Trip-Planner) | Collaborative trip planning with maps, invites, and AI recommendations | React · TypeScript · Supabase · Google Maps |
